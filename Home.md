@@ -1,3 +1,5 @@
+J'en étais à la page 26 du livre d'imperator.
+
 À faire : 
 * gestion de la famille ? Oarents, frères et soeurs ? dot pour al soeur à marier ?
 
